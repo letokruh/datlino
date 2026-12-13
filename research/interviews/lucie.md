@@ -26,3 +26,17 @@
 
 - **[filter-works]** _(delight)_ Filter "05" zúžil seznam na 1 dokumentů. Podle očekávání.
 - **[exam-prep-route]** _(confusion)_ ExamPrep se neposunula do session — něco s BM25 a málo materiálem.
+
+## Session 2026-07-01T22:08:13.922Z
+
+> Patnáct dokumentů, semestrálka. Prosím ať je to použitelné.
+
+- **[doc-grid]** _(delight)_ Grid ukazuje 15 dokumentů. Mřížka se naskládá v ~3 sloupcích podle šířky. To funguje pro 15 souborů.
+- **[filter-present]** _(delight)_ Filtrovací vstup se objevil nad seznamem dokumentů — použitelné pro velké knihovny. Při 200 souborech bych pořád chtěla i grouping podle složky, ale začátek dobrý.
+- **[filter-works]** _(delight)_ Filter "05" zúžil seznam na 1 dokumentů. Podle očekávání.
+
+## Session 2026-07-01T22:08:14.231Z
+
+> Patnáct dokumentů, semestrálka. Prosím ať je to použitelné.
+
+- **[exam-prep-route]** _(confusion)_ ExamPrep se neposunula do session — něco s BM25 a málo materiálem.
