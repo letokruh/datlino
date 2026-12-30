@@ -722,4 +722,21 @@ mod tests {
             .unwrap();
         assert!(m > 0, "ngram_stat should have rows");
     }
+
+    #[test]
+    fn session_is_dated_to_the_students_local_day() {
+        let mut conn = db::open_in_memory().unwrap();
+        conn.execute(
+            "INSERT INTO session(user_id, created_at, mode, alpha) VALUES (1, 0, 'diacritics', 0.0)",
+            [],
+        )
+        .unwrap();
+        let session_id: i64 = conn.last_insert_rowid();
+
+        finalize_session(&mut conn, 1, session_id, &[attempt("čř", &[])]).unwrap();
+        let day: String = conn
+            .query_row("SELECT last_session_date FROM user_profile WHERE id = 1", [], |r| r.get(0))
+            .unwrap();
+        assert_eq!(day, Local::now().date_naive().to_string());
+    }
 }
